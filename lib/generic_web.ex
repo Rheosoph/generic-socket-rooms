@@ -42,7 +42,7 @@ defmodule GenericWeb do
         layouts: [html: GenericWeb.Layouts]
 
       import Plug.Conn
-      import GenericWeb.Gettext
+      use Gettext, backend: GenericWeb.Gettext
 
       unquote(verified_routes())
     end

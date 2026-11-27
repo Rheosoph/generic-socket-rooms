@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "eslint ."
   },
   "dependencies": {
     "@tm9657/socket-client": "latest",
@@ -15,12 +15,12 @@
     "react-dom": "latest"
   },
   "devDependencies": {
-    "typescript": "latest",
+    "typescript": "~6.0.3",
     "@types/react": "latest",
     "@types/node": "latest",
     "@types/react-dom": "latest",
-    "autoprefixer": "latest",
     "postcss": "latest",
+    "@tailwindcss/postcss": "latest",
     "tailwindcss": "latest",
     "eslint": "latest",
     "eslint-config-next": "latest"
